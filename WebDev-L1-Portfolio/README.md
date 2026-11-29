@@ -3,7 +3,7 @@
 **Track:** Web Development & Designing · **Level 1 · Task 2**
  
 A responsive personal portfolio website: a digital résumé with about, skills, projects and contact sections.
- 
+ My name - Ashish kumar Email id- aashukushwaha7060@gmail.com
 ## Tech
 HTML5 and CSS3 (smooth scrolling is pure CSS, no JavaScript needed).
  
@@ -16,9 +16,4 @@ HTML5 and CSS3 (smooth scrolling is pure CSS, no JavaScript needed).
 - Smooth scroll navigation between sections
 - Consistent branding: one colour palette and two Google Fonts (Syne and DM Sans)
 - Responsive layout for desktop and mobile
-## Customise
-Replace "Your Name", the initials "YN", the email and the GitHub/LinkedIn URLs in `index.html`. To use a real photo, replace the `.avatar` div with an `<img>` tag.
- 
-## Run it
-Open `index.html` in any browser.
- 
+
