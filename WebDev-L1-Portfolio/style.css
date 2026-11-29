@@ -1,0 +1,32 @@
+:root{--bg:#F1EFFA;--ink:#1B1740;--pink:#FF5C7A;--mint:#7DE0C3;--white:#fff}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:'DM Sans',Arial,sans-serif;font-size:1.125rem;line-height:1.7;color:var(--ink);background:var(--bg)}
+h1,h2,h3,.brand{font-family:'Syne',Arial,sans-serif}
+a{color:var(--ink)}
+.nav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 24px;padding:14px 5vw;background:var(--ink)}
+.brand{font-size:1.5rem;font-weight:800;color:var(--mint);text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:8px 24px}
+nav a{color:var(--white);text-decoration:none;font-weight:500}
+nav a:hover,nav a:focus-visible{color:var(--pink)}
+.hero{display:flex;align-items:center;gap:48px;flex-wrap:wrap;padding:80px 5vw}
+.avatar{flex:0 0 auto;width:200px;height:200px;border-radius:50%;background:var(--pink);color:var(--white);display:grid;place-items:center;font:800 3.5rem 'Syne',Arial,sans-serif;border:8px solid var(--mint);box-shadow:12px 12px 0 var(--ink)}
+h1{font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.1;font-weight:800}
+.role{font-size:1.3rem;margin:8px 0 28px}
+.btn{display:inline-block;padding:13px 28px;background:var(--pink);color:var(--white);font-weight:500;text-decoration:none;border-radius:999px}
+.btn:hover,.btn:focus-visible{background:var(--ink)}
+.section{padding:72px 5vw}
+.tint{background:var(--white)}
+h2{font-size:clamp(1.6rem,3vw,2.3rem);font-weight:800;margin-bottom:24px}
+.about{max-width:62ch}
+.skills{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}
+.skills li{padding:16px;text-align:center;font-weight:500;background:var(--bg);border:2px solid var(--ink);border-radius:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.card{padding:28px;background:var(--white);border:2px solid var(--ink);border-radius:14px;box-shadow:6px 6px 0 var(--mint)}
+.card h3{font-size:1.3rem;margin-bottom:8px}
+.card a{display:inline-block;margin-top:12px;font-weight:500}
+.mail{font-size:1.4rem;font-weight:500}
+.links{margin-top:12px;display:flex;gap:20px;flex-wrap:wrap}
+footer{padding:28px 5vw;text-align:center;background:var(--ink);color:var(--white)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (max-width:600px){.hero{padding:48px 5vw}.section{padding:48px 5vw}.avatar{width:150px;height:150px;font-size:2.6rem}}
